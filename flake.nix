@@ -6,7 +6,7 @@
 
     nixpkgs.url = "github:NixOS/nixpkgs/nixpkgs-unstable";
     nixpkgs-stable-darwin.url = "github:NixOS/nixpkgs/nixpkgs-26.05-darwin";
-    nixpkgs-stable-nixos.url = "github:NixOS/nixpkgs/nixos-26.05";
+    nixpkgs-stable-nixos.url = "github:NixOS/nixpkgs/nixos-26.11";
     # Keep the expensive Parakeet/ONNX/CUDA closure independent of routine
     # stable and unstable package-set updates.
     nixpkgs-parakeet.url = "github:NixOS/nixpkgs/cf9d2fb3e50fa1cd5114c47505ea9177f7ff5f49";
